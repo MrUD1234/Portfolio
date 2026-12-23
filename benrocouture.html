@@ -1,372 +1,405 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BenroCouture — Case Study | Mr UD</title>
-    <meta name="description" content="BenroCouture Case Study — a refined fashion brand website by Udochukwu Agwulonu (Mr UD).">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <meta property="og:title" content="BenroCouture — Case Study | Mr UD">
-    <meta property="og:description" content="A refined digital experience for a growing luxury fashion brand — designed and built by Udochukwu Agwulonu.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="og.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="case-study.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BenroCouture Case Study — a refined fashion brand website by Udochukwu Agwulonu (Mr UD).">
+  <meta name="color-scheme" content="dark">
+  <title>BenroCouture — Case Study | Mr UD</title>
+  <link rel="icon" href="data:,">
+
+  <link rel="preload" href="assets/fonts/author-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="benrocouture.css">
+
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
+  <script src="recsafe.js" defer></script>
 </head>
 <body>
-    <a href="#main" class="skip-link">Skip to main content</a>
-    <header class="site-header">
-        <a href="index.html" class="logo">Mr UD</a>
-        <a href="index.html#work" class="back-link">Back to work &larr;</a>
-    </header>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <main id="main">
-        <div class="case-hero">
-        <div class="case-intro">
-            <p class="case-label">02 &mdash; BenroCouture</p>
-            <h1 class="case-title">A refined digital experience for a growing fashion brand.</h1>
-            <p class="case-description">BenroCouture needed a stronger digital presence that could communicate the quality of the brand, showcase its services, and give potential customers a clear way to connect with the business.</p>
-            <p class="case-role">Product Design &middot; UI/UX Design &middot; Web Development</p>
-        </div>
-
-        <dl class="case-meta case-meta--four">
-            <div class="case-meta-item">
-                <dt>Client</dt>
-                <dd>BenroCouture</dd>
-            </div>
-            <div class="case-meta-item">
-                <dt>Role</dt>
-                <dd>Product Designer &amp; Web Developer</dd>
-            </div>
-            <div class="case-meta-item">
-                <dt>Type</dt>
-                <dd>Fashion Brand Website</dd>
-            </div>
-            <div class="case-meta-item">
-                <dt>Status</dt>
-                <dd>Live</dd>
-            </div>
-        </dl>
-
-        <a href="https://benro-couture.vercel.app/" target="_blank" rel="noopener" class="cta-primary case-cta">Visit Website &rarr;</a>
-
-        <figure class="case-visual">
-            <div class="phone-mockup">
-                <div class="phone-screen">
-                    <img src="Benrocouture%20screens/Benrocouture%20hero.PNG" alt="BenroCouture website homepage - the live fashion brand site">
-                </div>
-            </div>
-        </figure>
+  <header class="site-header">
+    <div class="container">
+      <div class="nav">
+        <a class="nav__wordmark" href="index.html" aria-label="Mr UD home">Mr UD</a>
+        <a class="case-back-link" href="index.html#work">Back to Selected Work <span aria-hidden="true">&larr;</span></a>
+      </div>
     </div>
+  </header>
 
-    <section class="context-section">
-        <div class="context-grid">
-            <div class="context-heading">
-                <p class="section-label reveal">The Business Context</p>
-                <h2 class="context-title reveal">The physical brand had evolved. Its digital presence needed to catch up.</h2>
-            </div>
-            <div class="context-body">
-                <p class="reveal">BenroCouture had created a more polished physical environment for its fashion business and academy, but potential customers still needed a clear way to experience the brand online.</p>
-                <p class="reveal">The opportunity was to create a digital presence that reflected the quality of the business, showcased what it offers, and gave visitors a straightforward path to connect.</p>
-            </div>
+  <main id="main-content" class="site-main case-main" tabindex="-1">
+    <section class="case-hero container" aria-labelledby="case-title">
+      <div class="case-hero__identity">
+        <p class="case-eyebrow" data-reveal style="--reveal-delay: 0ms;">02 &mdash; BenroCouture</p>
+        <h1 class="case-hero__title" id="case-title" data-reveal style="--reveal-delay: 90ms;">A refined digital experience for a growing fashion brand.</h1>
+      </div>
+
+      <div class="case-hero__body">
+        <div class="case-intro">
+          <p data-reveal style="--reveal-delay: 120ms;">BenroCouture needed a stronger digital presence that could communicate the quality of the brand, showcase its services, and give potential customers a clear way to connect with the business.</p>
+          <p class="case-role" data-reveal style="--reveal-delay: 200ms;">Product Design &middot; UI/UX Design &middot; Web Development</p>
         </div>
 
-        <ol class="context-goals">
-            <li class="context-goal reveal">
-                <span class="context-goal-label">01 &mdash; Communicate the Brand</span>
-                <p class="context-goal-description">Create a digital experience that reflects the quality and personality of BenroCouture.</p>
-            </li>
-            <li class="context-goal reveal">
-                <span class="context-goal-label">02 &mdash; Showcase the Offering</span>
-                <p class="context-goal-description">Make the fashion services and academy offering easy for visitors to understand.</p>
-            </li>
-            <li class="context-goal reveal">
-                <span class="context-goal-label">03 &mdash; Make Connection Simple</span>
-                <p class="context-goal-description">Give potential customers a clear and accessible way to get in touch with the business.</p>
-            </li>
+        <div class="case-hero__device" data-reveal style="--reveal-delay: 160ms;">
+          <div class="device">
+            <span class="device__side device__side--left" aria-hidden="true"></span>
+            <span class="device__side device__side--right" aria-hidden="true"></span>
+            <div class="device__glass">
+              <div class="device__screen">
+                <img src="Benrocouture screens/Benrocouture hero.PNG" alt="BenroCouture website homepage - the live fashion brand site" width="828" height="1792" loading="eager" fetchpriority="high" decoding="async">
+                <span class="device__glare" aria-hidden="true"></span>
+                <span class="device__island" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <dl class="case-meta">
+        <div class="case-meta__item" data-reveal style="--reveal-delay: 0ms;">
+          <dt>Client</dt>
+          <dd>BenroCouture</dd>
+        </div>
+        <div class="case-meta__item" data-reveal style="--reveal-delay: 80ms;">
+          <dt>Role</dt>
+          <dd>Product Designer &amp; Web Developer</dd>
+        </div>
+        <div class="case-meta__item" data-reveal style="--reveal-delay: 160ms;">
+          <dt>Type</dt>
+          <dd>Fashion Brand Website</dd>
+        </div>
+        <div class="case-meta__item" data-reveal style="--reveal-delay: 240ms;">
+          <dt>Status</dt>
+          <dd>Live</dd>
+        </div>
+      </dl>
+
+      <div class="case-hero__cta" data-reveal>
+        <a class="button button--primary case-cta" href="https://benro-couture.vercel.app/" target="_blank" rel="noopener">Visit Website <span class="case-arrow" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="case-section container" aria-labelledby="context-title">
+      <div class="case-section__marker">
+        <span data-reveal style="--reveal-delay: 0ms;">01</span>
+        <span class="case-marker__rule" data-reveal="rule" style="--reveal-delay: 80ms;" aria-hidden="true"></span>
+      </div>
+      <div class="case-section__content">
+        <p class="case-label" data-reveal style="--reveal-delay: 100ms;">The Business Context</p>
+        <h2 id="context-title" data-reveal style="--reveal-delay: 140ms;">The physical brand had evolved. Its digital presence needed to catch up.</h2>
+        <div class="case-prose">
+          <p data-reveal>BenroCouture had created a more polished physical environment for its fashion business and academy, but potential customers still needed a clear way to experience the brand online.</p>
+          <p data-reveal>The opportunity was to create a digital presence that reflected the quality of the business, showcased what it offers, and gave visitors a straightforward path to connect.</p>
+        </div>
+
+        <ol class="case-goals">
+          <li class="case-goal" data-reveal>
+            <span class="case-goal__label">01 &mdash; Communicate the Brand</span>
+            <p class="case-goal__description">Create a digital experience that reflects the quality and personality of BenroCouture.</p>
+          </li>
+          <li class="case-goal" data-reveal>
+            <span class="case-goal__label">02 &mdash; Showcase the Offering</span>
+            <p class="case-goal__description">Make the fashion services and academy offering easy for visitors to understand.</p>
+          </li>
+          <li class="case-goal" data-reveal>
+            <span class="case-goal__label">03 &mdash; Make Connection Simple</span>
+            <p class="case-goal__description">Give potential customers a clear and accessible way to get in touch with the business.</p>
+          </li>
         </ol>
 
-        <figure class="context-image">
-            <div class="phone-mockup">
-                <div class="phone-screen">
-                    <img src="Benrocouture%20screens/Benrocouture%20lookbook.PNG" alt="The BenroCouture lookbook - clothing created by the fashion house" loading="lazy">
+        <div class="case-single-device">
+          <figure class="case-phone-figure" data-reveal>
+            <div class="device">
+              <span class="device__side device__side--left" aria-hidden="true"></span>
+              <span class="device__side device__side--right" aria-hidden="true"></span>
+              <div class="device__glass">
+                <div class="device__screen">
+                  <img src="Benrocouture screens/Benrocouture lookbook.PNG" alt="The BenroCouture lookbook - clothing created by the fashion house" width="828" height="1792" loading="lazy" decoding="async">
+                  <span class="device__glare" aria-hidden="true"></span>
+                  <span class="device__island" aria-hidden="true"></span>
                 </div>
+              </div>
             </div>
-            <figcaption class="screen-caption">
-                <span>The BenroCouture lookbook</span>
-                <p>A look at the clothing the brand creates.</p>
+            <figcaption>
+              <span class="case-caption__label">The BenroCouture lookbook</span>
+              <span class="case-caption__text">A look at the clothing the brand creates.</span>
             </figcaption>
-        </figure>
+          </figure>
+        </div>
+      </div>
     </section>
 
-    <section class="approach-section">
-        <div class="approach-grid">
-            <div class="approach-intro">
-                <p class="section-label reveal">The Design Approach</p>
-                <h2 class="approach-title reveal">Make the quality of the brand clear before a visitor ever walks through the door.</h2>
-                <p class="approach-copy reveal">The website needed to do more than present information. It needed to communicate the character of BenroCouture, make the brand's offerings easy to understand, and create a clear path for potential customers to take the next step.</p>
-                <p class="approach-copy reveal">I approached the experience around three priorities: communicate the brand, showcase the work, and make connecting with the business effortless.</p>
-            </div>
-
-            <ol class="approach-principles">
-                <li class="approach-principle reveal">
-                    <h3 class="approach-principle-title">01 &mdash; Communicate the Brand</h3>
-                    <p class="approach-principle-text">Create a visual experience that feels consistent with the quality and personality of the physical brand.</p>
-                </li>
-                <li class="approach-principle reveal">
-                    <h3 class="approach-principle-title">02 &mdash; Showcase the Work</h3>
-                    <p class="approach-principle-text">Use the brand's own imagery and content to give visitors a clearer sense of the fashion business and academy.</p>
-                </li>
-                <li class="approach-principle reveal">
-                    <h3 class="approach-principle-title">03 &mdash; Make the Next Step Obvious</h3>
-                    <p class="approach-principle-text">Reduce friction between discovering the brand and getting in touch with the business.</p>
-                </li>
-            </ol>
+    <section class="case-section container" aria-labelledby="approach-title">
+      <div class="case-section__marker">
+        <span data-reveal style="--reveal-delay: 0ms;">02</span>
+        <span class="case-marker__rule" data-reveal="rule" style="--reveal-delay: 80ms;" aria-hidden="true"></span>
+      </div>
+      <div class="case-section__content">
+        <p class="case-label" data-reveal style="--reveal-delay: 100ms;">The Design Approach</p>
+        <h2 id="approach-title" data-reveal style="--reveal-delay: 140ms;">Make the quality of the brand clear before a visitor ever walks through the door.</h2>
+        <div class="case-prose">
+          <p data-reveal>The website needed to do more than present information. It needed to communicate the character of BenroCouture, make the brand's offerings easy to understand, and create a clear path for potential customers to take the next step.</p>
+          <p data-reveal>I approached the experience around three priorities: communicate the brand, showcase the work, and make connecting with the business effortless.</p>
         </div>
 
-        <figure class="approach-visual">
-            <div class="phone-mockup">
-                <div class="phone-screen">
-                    <img src="Benrocouture%20screens/Benrocouture%20showcase.PNG" alt="BenroCouture website showcase - the visual language of the finished site" loading="lazy">
+        <ol class="case-principles">
+          <li class="case-principle" data-reveal>
+            <h3>01 &mdash; Communicate the Brand</h3>
+            <p>Create a visual experience that feels consistent with the quality and personality of the physical brand.</p>
+          </li>
+          <li class="case-principle" data-reveal>
+            <h3>02 &mdash; Showcase the Work</h3>
+            <p>Use the brand's own imagery and content to give visitors a clearer sense of the fashion business and academy.</p>
+          </li>
+          <li class="case-principle" data-reveal>
+            <h3>03 &mdash; Make the Next Step Obvious</h3>
+            <p>Reduce friction between discovering the brand and getting in touch with the business.</p>
+          </li>
+        </ol>
+
+        <div class="case-single-device">
+          <figure class="case-phone-figure" data-reveal>
+            <div class="device">
+              <span class="device__side device__side--left" aria-hidden="true"></span>
+              <span class="device__side device__side--right" aria-hidden="true"></span>
+              <div class="device__glass">
+                <div class="device__screen">
+                  <img src="Benrocouture screens/Benrocouture showcase.PNG" alt="BenroCouture website showcase - the visual language of the finished site" width="828" height="1792" loading="lazy" decoding="async">
+                  <span class="device__glare" aria-hidden="true"></span>
+                  <span class="device__island" aria-hidden="true"></span>
                 </div>
+              </div>
             </div>
-            <figcaption class="screen-caption">
-                <span>The BenroCouture website</span>
-                <p>The finished site's visual language.</p>
+            <figcaption>
+              <span class="case-caption__label">The BenroCouture website</span>
+              <span class="case-caption__text">The finished site's visual language.</span>
             </figcaption>
-        </figure>
+          </figure>
+        </div>
+      </div>
     </section>
 
-    <section class="designx-section">
-        <div class="designx-intro">
-            <p class="section-label reveal">Designing the Experience</p>
-            <h2 class="designx-title reveal">Turn a visitor's first impression into a clear next step.</h2>
-            <p class="designx-copy reveal">The experience was designed to help visitors understand the brand quickly, see the quality of the work, understand what BenroCouture offers, and know exactly how to continue the conversation.</p>
+    <section class="case-section container" aria-labelledby="experience-title">
+      <div class="case-section__marker">
+        <span data-reveal style="--reveal-delay: 0ms;">03</span>
+        <span class="case-marker__rule" data-reveal="rule" style="--reveal-delay: 80ms;" aria-hidden="true"></span>
+      </div>
+      <div class="case-section__content">
+        <p class="case-label" data-reveal style="--reveal-delay: 100ms;">Designing the Experience</p>
+        <h2 id="experience-title" data-reveal style="--reveal-delay: 140ms;">Turn a visitor's first impression into a clear next step.</h2>
+        <div class="case-prose">
+          <p data-reveal>The experience was designed to help visitors understand the brand quickly, see the quality of the work, understand what BenroCouture offers, and know exactly how to continue the conversation.</p>
         </div>
 
-        <div class="designx-list">
-            <article class="designx-item reveal">
-                <div class="designx-text">
-                    <p class="designx-number">01</p>
-                    <h3 class="designx-item-title">Establish the Brand Immediately</h3>
-                    <p class="designx-item-caption">Lead with strong visual storytelling and a clear value proposition so visitors understand what BenroCouture is about without having to search for it.</p>
-                </div>
-                <figure class="designx-visual">
-                    <div class="phone-mockup">
-                        <div class="phone-screen">
-                            <img src="Benrocouture%20screens/Benrocouture%20hero.PNG" alt="BenroCouture website homepage" loading="lazy">
-                        </div>
-                    </div>
-                    <figcaption class="screen-caption">
-                        <span>Visual 01 &mdash; Homepage</span>
-                        <p>The brand is established immediately on arrival.</p>
-                    </figcaption>
-                </figure>
-            </article>
-
-            <article class="designx-item designx-item--reverse reveal">
-                <div class="designx-text">
-                    <p class="designx-number">02</p>
-                    <h3 class="designx-item-title">Let the Work Speak</h3>
-                    <p class="designx-item-caption">Use the brand's own photography and visual content to showcase the craftsmanship, fashion work, and learning environment rather than relying on generic imagery.</p>
-                </div>
-                <figure class="designx-visual">
-                    <div class="phone-mockup">
-                        <div class="phone-screen">
-                            <img src="Benrocouture%20screens/Benrocouture%20styles.PNG" alt="BenroCouture website showcase of fashion work" loading="lazy">
-                        </div>
-                    </div>
-                    <figcaption class="screen-caption">
-                        <span>Visual 02 &mdash; The Work</span>
-                        <p>The brand's own imagery carries the experience.</p>
-                    </figcaption>
-                </figure>
-            </article>
-
-            <article class="designx-item reveal">
-                <div class="designx-text">
-                    <p class="designx-number">03</p>
-                    <h3 class="designx-item-title">Create a Clear Path to Contact</h3>
-                    <p class="designx-item-caption">Once visitors understand the brand and its offering, make contacting BenroCouture easy and accessible throughout the experience.</p>
-                </div>
-                <figure class="designx-visual">
-                    <div class="phone-mockup">
-                        <div class="phone-screen">
-                            <img src="Benrocouture%20screens/Benrocouture%20book%20consultation.PNG" alt="BenroCouture website consultation and contact screen" loading="lazy">
-                        </div>
-                    </div>
-                    <figcaption class="screen-caption">
-                        <span>Visual 03 &mdash; Contact</span>
-                        <p>A clear, accessible path to continue the conversation.</p>
-                    </figcaption>
-                </figure>
-            </article>
-        </div>
-    </section>
-
-    <section class="build-section">
-        <div class="build-intro">
-            <p class="section-label reveal">From Design to Development</p>
-            <h2 class="build-title reveal">Designed to look right. Built to work.</h2>
-            <p class="build-copy reveal">Once the experience was defined, I took the design into development and turned the interface into a responsive, functional website.</p>
-            <p class="build-copy reveal">The goal was not simply to reproduce the designs. The implementation needed to preserve the visual quality of the experience across screen sizes while making the important interactions and contact flow work reliably.</p>
-        </div>
-
-        <div class="build-items">
-            <article class="build-item reveal">
-                <div class="build-item-text">
-                    <p class="build-item-number">01</p>
-                    <h3 class="build-item-title">Responsive Implementation</h3>
-                    <p class="build-item-caption">Translate the desktop experience into a responsive interface that remains clear, usable, and visually consistent across mobile, tablet, and desktop.</p>
-                </div>
-                <figure class="build-item-visual">
-                    <div class="desktop-mockup">
-                        <div class="desktop-bar">
-                            <span class="desktop-dots">
-                                <span class="desktop-dot"></span>
-                                <span class="desktop-dot"></span>
-                                <span class="desktop-dot"></span>
-                            </span>
-                            <span class="desktop-url">benro-couture.vercel.app</span>
-                        </div>
-                        <div class="desktop-screen">
-                            <img src="Benrocouture%20screens/Desktop%20homepage%202.png" alt="The BenroCouture website on desktop - the responsive homepage" loading="lazy">
-                        </div>
-                    </div>
-                    <figcaption class="screen-caption">
-                        <span>The homepage</span>
-                        <p>The experience, built and working across screen sizes.</p>
-                    </figcaption>
-                </figure>
-            </article>
-
-            <article class="build-item build-item--reverse reveal">
-                <div class="build-item-text">
-                    <p class="build-item-number">02</p>
-                    <h3 class="build-item-title">Real Content, Real Experience</h3>
-                    <p class="build-item-caption">Build the experience around BenroCouture's actual brand assets, services, and content so the final product feels like a real business website rather than a design concept.</p>
-                </div>
-                <figure class="build-item-visual">
-                    <div class="desktop-mockup">
-                        <div class="desktop-bar">
-                            <span class="desktop-dots">
-                                <span class="desktop-dot"></span>
-                                <span class="desktop-dot"></span>
-                                <span class="desktop-dot"></span>
-                            </span>
-                            <span class="desktop-url">benro-couture.vercel.app</span>
-                        </div>
-                        <div class="desktop-screen">
-                            <img src="Benrocouture%20screens/Desktop%20lookbook.png" alt="The BenroCouture lookbook section - real brand content" loading="lazy">
-                        </div>
-                    </div>
-                    <figcaption class="screen-caption">
-                        <span>The lookbook</span>
-                        <p>Brand imagery and content, presented as they are.</p>
-                    </figcaption>
-                </figure>
-            </article>
-
-            <article class="build-item reveal">
-                <div class="build-item-text">
-                    <p class="build-item-number">03</p>
-                    <h3 class="build-item-title">Functional Contact Flow</h3>
-                    <p class="build-item-caption">Connect the interface to a working contact experience so visitors have a straightforward way to reach the business.</p>
-                </div>
-                <figure class="build-item-visual">
-                    <div class="desktop-mockup">
-                        <div class="desktop-bar">
-                            <span class="desktop-dots">
-                                <span class="desktop-dot"></span>
-                                <span class="desktop-dot"></span>
-                                <span class="desktop-dot"></span>
-                            </span>
-                            <span class="desktop-url">benro-couture.vercel.app</span>
-                        </div>
-                        <div class="desktop-screen">
-                            <img src="Benrocouture%20screens/Desktop%20contact.png" alt="The BenroCouture contact experience - the consultation screen" loading="lazy">
-                        </div>
-                    </div>
-                    <figcaption class="screen-caption">
-                        <span>Contact &amp; consultation</span>
-                        <p>A working path for visitors to reach the business.</p>
-                    </figcaption>
-                </figure>
-            </article>
-        </div>
-    </section>
-
-    <section class="current-section">
-        <div class="current-grid">
-            <div class="current-heading">
-                <p class="section-label reveal">Current State</p>
-                <h2 class="current-title reveal">From a business need to a live digital experience.</h2>
-                <div class="current-body">
-                    <p class="reveal">BenroCouture started with a simple need: create a digital presence that better represented the quality of the business and gave potential customers a clearer way to connect.</p>
-                    <p class="reveal">I took the project from understanding the business and defining the experience through interface design, responsive implementation, and development.</p>
-                    <p class="reveal">The result is a live website that BenroCouture can use as part of its digital presence.</p>
-                </div>
-                <div class="current-takeaway reveal">
-                    <p>Working on BenroCouture reinforced the value of connecting design decisions to the real needs of a business. The final experience wasn't created as a visual exercise&mdash;it was designed to serve an actual brand, communicate its offering, and work across devices.</p>
-                </div>
-                <div class="cta-row reveal">
-                    <a href="https://benro-couture.vercel.app/" target="_blank" rel="noopener" class="cta-primary">Visit the live website &rarr;</a>
-                    <a href="index.html#work" class="cta-secondary">Back to Selected Work &rarr;</a>
-                </div>
+        <div class="case-feature-list">
+          <article class="case-feature">
+            <div class="case-feature__text" data-reveal style="--reveal-delay: 0ms;">
+              <span class="case-feature__number">01</span>
+              <h3>Establish the Brand Immediately</h3>
+              <p>Lead with strong visual storytelling and a clear value proposition so visitors understand what BenroCouture is about without having to search for it.</p>
             </div>
-
-            <figure class="current-visual">
-                <div class="desktop-mockup">
-                    <div class="desktop-bar">
-                        <span class="desktop-dots">
-                            <span class="desktop-dot"></span>
-                            <span class="desktop-dot"></span>
-                            <span class="desktop-dot"></span>
-                        </span>
-                        <span class="desktop-url">benro-couture.vercel.app</span>
-                    </div>
-                    <div class="desktop-screen">
-                        <img src="Benrocouture%20screens/Desktop%20homepage%202.png" alt="The live BenroCouture website - homepage" loading="lazy">
-                    </div>
+            <figure class="case-phone-figure" data-reveal style="--reveal-delay: 100ms;">
+              <div class="device">
+                <span class="device__side device__side--left" aria-hidden="true"></span>
+                <span class="device__side device__side--right" aria-hidden="true"></span>
+                <div class="device__glass">
+                  <div class="device__screen">
+                    <img src="Benrocouture screens/Benrocouture hero.PNG" alt="BenroCouture website homepage" width="828" height="1792" loading="lazy" decoding="async">
+                    <span class="device__glare" aria-hidden="true"></span>
+                    <span class="device__island" aria-hidden="true"></span>
+                  </div>
                 </div>
+              </div>
+              <figcaption>
+                <span class="case-caption__label">Visual 01 &mdash; Homepage</span>
+                <span class="case-caption__text">The brand is established immediately on arrival.</span>
+              </figcaption>
             </figure>
+          </article>
+
+          <article class="case-feature case-feature--reverse">
+            <div class="case-feature__text" data-reveal style="--reveal-delay: 0ms;">
+              <span class="case-feature__number">02</span>
+              <h3>Let the Work Speak</h3>
+              <p>Use the brand's own photography and visual content to showcase the craftsmanship, fashion work, and learning environment rather than relying on generic imagery.</p>
+            </div>
+            <figure class="case-phone-figure" data-reveal style="--reveal-delay: 100ms;">
+              <div class="device">
+                <span class="device__side device__side--left" aria-hidden="true"></span>
+                <span class="device__side device__side--right" aria-hidden="true"></span>
+                <div class="device__glass">
+                  <div class="device__screen">
+                    <img src="Benrocouture screens/Benrocouture styles.PNG" alt="BenroCouture website showcase of fashion work" width="828" height="1792" loading="lazy" decoding="async">
+                    <span class="device__glare" aria-hidden="true"></span>
+                    <span class="device__island" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+              <figcaption>
+                <span class="case-caption__label">Visual 02 &mdash; The Work</span>
+                <span class="case-caption__text">The brand's own imagery carries the experience.</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-feature">
+            <div class="case-feature__text" data-reveal style="--reveal-delay: 0ms;">
+              <span class="case-feature__number">03</span>
+              <h3>Create a Clear Path to Contact</h3>
+              <p>Once visitors understand the brand and its offering, make contacting BenroCouture easy and accessible throughout the experience.</p>
+            </div>
+            <figure class="case-phone-figure" data-reveal style="--reveal-delay: 100ms;">
+              <div class="device">
+                <span class="device__side device__side--left" aria-hidden="true"></span>
+                <span class="device__side device__side--right" aria-hidden="true"></span>
+                <div class="device__glass">
+                  <div class="device__screen">
+                    <img src="Benrocouture screens/Benrocouture book consultation.PNG" alt="BenroCouture website consultation and contact screen" width="828" height="1792" loading="lazy" decoding="async">
+                    <span class="device__glare" aria-hidden="true"></span>
+                    <span class="device__island" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+              <figcaption>
+                <span class="case-caption__label">Visual 03 &mdash; Contact</span>
+                <span class="case-caption__text">A clear, accessible path to continue the conversation.</span>
+              </figcaption>
+            </figure>
+          </article>
         </div>
+      </div>
     </section>
 
-    <nav class="next-project">
-        <p class="next-project-label">Next Project</p>
-        <a href="floai.html" class="next-project-link">
-            <h3 class="next-project-name">FloAI</h3>
-            <p class="next-project-description">An AI-assisted productivity product designed to help people turn intentions into structured plans and follow through.</p>
-            <span class="next-project-cta">View case study &rarr;</span>
-        </a>
+    <section class="case-section container" aria-labelledby="build-title">
+      <div class="case-section__marker">
+        <span data-reveal style="--reveal-delay: 0ms;">04</span>
+        <span class="case-marker__rule" data-reveal="rule" style="--reveal-delay: 80ms;" aria-hidden="true"></span>
+      </div>
+      <div class="case-section__content">
+        <p class="case-label" data-reveal style="--reveal-delay: 100ms;">From Design to Development</p>
+        <h2 id="build-title" data-reveal style="--reveal-delay: 140ms;">Designed to look right. Built to work.</h2>
+        <div class="case-prose">
+          <p data-reveal>Once the experience was defined, I took the design into development and turned the interface into a responsive, functional website.</p>
+          <p data-reveal>The goal was not simply to reproduce the designs. The implementation needed to preserve the visual quality of the experience across screen sizes while making the important interactions and contact flow work reliably.</p>
+        </div>
+
+        <div class="case-feature-list">
+          <article class="case-feature case-feature--desktop">
+            <div class="case-feature__text" data-reveal style="--reveal-delay: 0ms;">
+              <span class="case-feature__number">01</span>
+              <h3>Responsive Implementation</h3>
+              <p>Translate the desktop experience into a responsive interface that remains clear, usable, and visually consistent across mobile, tablet, and desktop.</p>
+            </div>
+            <figure class="case-desktop-figure" data-reveal style="--reveal-delay: 100ms;">
+              <img src="Benrocouture screens/Desktop homepage 2.png" alt="The BenroCouture website on desktop - the responsive homepage" width="1918" height="954" loading="lazy" decoding="async">
+              <figcaption>
+                <span class="case-caption__label">The homepage</span>
+                <span class="case-caption__text">The experience, built and working across screen sizes.</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-feature case-feature--reverse case-feature--desktop">
+            <div class="case-feature__text" data-reveal style="--reveal-delay: 0ms;">
+              <span class="case-feature__number">02</span>
+              <h3>Real Content, Real Experience</h3>
+              <p>Build the experience around BenroCouture's actual brand assets, services, and content so the final product feels like a real business website rather than a design concept.</p>
+            </div>
+            <figure class="case-desktop-figure" data-reveal style="--reveal-delay: 100ms;">
+              <img src="Benrocouture screens/Desktop lookbook.png" alt="The BenroCouture lookbook section - real brand content" width="1919" height="946" loading="lazy" decoding="async">
+              <figcaption>
+                <span class="case-caption__label">The lookbook</span>
+                <span class="case-caption__text">Brand imagery and content, presented as they are.</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-feature case-feature--desktop">
+            <div class="case-feature__text" data-reveal style="--reveal-delay: 0ms;">
+              <span class="case-feature__number">03</span>
+              <h3>Functional Contact Flow</h3>
+              <p>Connect the interface to a working contact experience so visitors have a straightforward way to reach the business.</p>
+            </div>
+            <figure class="case-desktop-figure" data-reveal style="--reveal-delay: 100ms;">
+              <img src="Benrocouture screens/Desktop contact.png" alt="The BenroCouture contact section - Book Consultation and Chat on WhatsApp actions" width="1919" height="933" loading="lazy" decoding="async">
+              <figcaption>
+                <span class="case-caption__label">Contact &amp; consultation</span>
+                <span class="case-caption__text">A working path for visitors to reach the business.</span>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section container" aria-labelledby="current-title">
+      <div class="case-section__marker">
+        <span data-reveal style="--reveal-delay: 0ms;">05</span>
+        <span class="case-marker__rule" data-reveal="rule" style="--reveal-delay: 80ms;" aria-hidden="true"></span>
+      </div>
+      <div class="case-section__content">
+        <p class="case-label" data-reveal style="--reveal-delay: 100ms;">Current State</p>
+        <h2 id="current-title" data-reveal style="--reveal-delay: 140ms;">From a business need to a live digital experience.</h2>
+        <div class="case-prose">
+          <p data-reveal>BenroCouture started with a simple need: create a digital presence that better represented the quality of the business and gave potential customers a clearer way to connect.</p>
+          <p data-reveal>I took the project from understanding the business and defining the experience through interface design, responsive implementation, and development.</p>
+          <p data-reveal>The result is a live website that BenroCouture can use as part of its digital presence.</p>
+        </div>
+
+        <div class="case-takeaway" data-reveal>
+          <p>Working on BenroCouture reinforced the value of connecting design decisions to the real needs of a business. The final experience wasn't created as a visual exercise&mdash;it was designed to serve an actual brand, communicate its offering, and work across devices.</p>
+        </div>
+
+        <div class="case-cta-row" data-reveal>
+          <a class="button button--primary case-cta" href="https://benro-couture.vercel.app/" target="_blank" rel="noopener">Visit the live website <span class="case-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="case-text-link" href="index.html#work">Back to Selected Work <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <figure class="case-desktop-figure case-current-visual" data-reveal>
+          <img src="Benrocouture screens/Desktop homepage 2.png" alt="The live BenroCouture website - homepage" width="1918" height="954" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <nav class="case-next container" aria-label="Next project">
+      <p class="case-label" data-reveal>Next Project</p>
+      <a class="case-next__link" href="recsafe.html" data-reveal>
+        <h2>RecSafe</h2>
+        <p>A membership and contribution management platform that helps associations track payments, verify submitted receipts and maintain transparent financial records.</p>
+        <span class="case-next__cta">View case study <span aria-hidden="true">&rarr;</span></span>
+      </a>
     </nav>
-    </main>
+  </main>
 
-    <script>
-        document.documentElement.classList.add('js');
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__identity">
+          <p class="site-footer__wordmark">MR UD</p>
+          <p class="site-footer__role">PRODUCT DESIGNER &amp; PRODUCT ENGINEER</p>
+        </div>
 
-        document.addEventListener('DOMContentLoaded', () => {
-            const revealElements = document.querySelectorAll('.reveal');
+        <nav class="site-footer__nav" aria-label="Footer">
+          <ul class="site-footer__links">
+            <li><a href="index.html#work">Work</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
 
-            if ('IntersectionObserver' in window) {
-                const revealObserver = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('is-visible');
-                            revealObserver.unobserve(entry.target);
-                        }
-                    });
-                }, { threshold: 0.1, rootMargin: '0px 0px -8% 0px' });
+      <p class="site-footer__copyright">&copy; <span id="footer-year">2026</span> Udochukwu Agwulonu. All rights reserved.</p>
+    </div>
 
-                revealElements.forEach(el => revealObserver.observe(el));
-            } else {
-                revealElements.forEach(el => el.classList.add('is-visible'));
-            }
-        });
-    </script>
+    <div class="site-footer__signature" aria-hidden="true">
+      <span class="site-footer__signature-text">UDOCHUKWU AGWULONU</span>
+    </div>
+  </footer>
 </body>
 </html>

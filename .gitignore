@@ -1,0 +1,29 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+
+# Dependencies & generated output
+node_modules/
+dist/
+build/
+.cache/
+
+# Vercel local state
+.vercel/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs & local review/debug helpers
+*.log
+_dbg.py
+_m.py
+
+# Generated mockup experiments / review-only screens (deployed RecSafe assets live in assets/projects/recsafe/)
+RecSafe screens/

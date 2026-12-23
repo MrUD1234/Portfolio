@@ -1,190 +1,406 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mr UD | Product Engineer</title>
-    <meta name="description" content="Portfolio of Udochukwu Agwulonu, a Product Engineer who turns complex ideas into simple digital products.">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <meta property="og:title" content="Mr UD | Product Engineer">
-    <meta property="og:description" content="I turn complex ideas into simple digital products. Portfolio of Udochukwu Agwulonu.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="og.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website.">
+  <meta name="color-scheme" content="dark">
+  <title>Udochukwu Agwulonu | Product Designer &amp; Product Engineer</title>
+
+  <link rel="preload" href="assets/fonts/author-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    document.documentElement.classList.add('js');
+
+    try {
+      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var navEntry = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+      var navType = navEntry ? navEntry.type : '';
+      var seen = false;
+      try { seen = sessionStorage.getItem('introSeen') === '1'; } catch (e) {}
+
+      if (!reduced && (navType === 'reload' || !seen)) {
+        document.documentElement.classList.add('intro-pending');
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
-    <a href="#main" class="skip-link">Skip to main content</a>
-    <header class="site-header">
-        <div class="logo">Mr UD</div>
-        <button class="hamburger" aria-label="Toggle navigation" aria-controls="main-nav" aria-expanded="false">
-            <span></span>
-            <span></span>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="intro" id="intro" aria-hidden="true">
+    <span class="intro__door intro__door--left" aria-hidden="true"></span>
+    <span class="intro__door intro__door--right" aria-hidden="true"></span>
+
+    <span class="intro__beam" aria-hidden="true"></span>
+
+    <div class="intro__frame">
+      <span class="intro__label intro__label--top">MR UD / OPENING EXPERIENCE</span>
+
+      <div class="intro__core">
+        <span class="intro__count" id="intro-count">000</span>
+      </div>
+
+      <span class="intro__label intro__label--left" id="intro-seq">SEQUENCE / 01</span>
+      <span class="intro__label intro__label--right">SYSTEM READY</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav">
+        <a class="nav__wordmark" href="#home" aria-label="Mr UD home">Mr UD</a>
+
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false">
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
         </button>
-        <nav class="main-nav" id="main-nav" aria-label="Primary">
-            <a href="#work">Work</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#contact">Contact</a>
+
+        <nav class="nav__menu" id="primary-nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="#work">Work</a></li>
+            <li class="nav__item"><a class="nav__link" href="#about">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="#services">Services</a></li>
+            <li class="nav__item"><a class="nav__link" href="#contact">Contact</a></li>
+          </ul>
         </nav>
-    </header>
+      </div>
+    </div>
+  </header>
 
-    <main id="main">
-        <section class="hero-section">
-            <div class="hero-content">
-                <div class="hero-text-wrapper">
-                    <p class="hero-name">Udochukwu Agwulonu</p>
-                    <h1 class="hero-role">Product Engineer</h1>
-                    <p class="hero-primary-statement">I turn complex ideas into simple digital products.</p>
-                    <p class="hero-supporting-text">I design and build thoughtful digital experiences—from early product ideas to working products.</p>
-                    <a href="#work" class="hero-cta">View my work &rarr;</a>
-                </div>
-            </div>
-            <div class="hero-image-wrapper">
-                <img src="hero.jpg" alt="Udochukwu Agwulonu, Product Engineer" class="hero-image" fetchpriority="high">
-            </div>
-        </section>
+  <div class="opening" id="home">
+    <main id="main-content" class="site-main" tabindex="-1">
+      <section class="hero" aria-label="Introduction">
+        <div class="container hero__container">
+          <div class="hero__inner">
+            <div class="hero__content">
+              <p class="hero__name">Udochukwu Agwulonu</p>
+              <p class="hero__designation">PRODUCT DESIGNER &amp; PRODUCT ENGINEER</p>
 
-        <section id="work" class="work-section">
-            <div class="work-intro">
-                <p class="section-label">Selected Work</p>
-                <h2 class="section-heading">A selection of digital products I've designed and built.</h2>
+              <h1 class="hero__headline"><span class="hero__headline-line">I think, design and</span> <span class="hero__headline-line">build digital products</span> <span class="hero__headline-line">from the ground up.</span></h1>
+
+              <p class="hero__description">
+                I turn complex ideas into useful digital products through product thinking, design and engineering.
+              </p>
+
+              <div class="hero__actions">
+                <a class="button button--primary" href="#work">Explore my work</a>
+                <a class="button button--secondary" href="https://wa.me/2348032317066" target="_blank" rel="noopener noreferrer">Get in touch</a>
+              </div>
             </div>
 
-            <div class="work-projects">
-                <article class="project project--featured">
-                    <div class="project-head reveal">
-                        <span class="project-number">01</span>
-                        <h3 class="project-title">FloAI</h3>
-                    </div>
-                    <p class="project-description reveal">An AI-assisted productivity app that turns intentions into structured plans and helps users follow through.</p>
-                    <ul class="project-tags reveal">
-                        <li>Product Design</li>
-                        <li>AI Product</li>
-                        <li>Product Engineering</li>
-                    </ul>
-                    <div class="project-media reveal">
-                        <div class="phone-mockup">
-                            <div class="phone-screen">
-                                <img src="FloAI%20screens/FloAI%20today%20screen.PNG" alt="FloAI Today screen - the daily plan and execution view" loading="lazy">
-                            </div>
-                        </div>
-                    </div>
-                    <a href="floai.html" class="project-cta reveal">View case study &rarr;</a>
-                </article>
+            <div class="hero__visual" aria-hidden="true"></div>
 
-                <article class="project project--secondary">
-                    <div class="project-head reveal">
-                        <span class="project-number">02</span>
-                        <h3 class="project-title">BenroCouture</h3>
-                    </div>
-                    <p class="project-description reveal">A refined e-commerce experience designed to give a luxury fashion brand a stronger digital presence and a clearer path to conversion.</p>
-                    <ul class="project-tags reveal">
-                        <li>Product Design</li>
-                        <li>UI/UX Design</li>
-                        <li>Web Development</li>
-                    </ul>
-                    <div class="project-media reveal">
-                        <div class="phone-mockup">
-                            <div class="phone-screen">
-                                <img src="Benrocouture%20screens/Benrocouture%20hero.PNG" alt="BenroCouture website hero" loading="lazy">
-                            </div>
-                        </div>
-                    </div>
-                    <a href="benrocouture.html" class="project-cta reveal">View case study &rarr;</a>
-                </article>
-            </div>
-        </section>
-
-        <section id="services" class="services-section">
-            <div class="services-grid">
-                <div class="services-intro reveal">
-                    <p class="section-label">What I Do</p>
-                    <h2 class="services-heading">I design and build digital products that make complex ideas simple.</h2>
-                    <p class="services-supporting">From product design to development, I help turn ideas into clear, functional digital experiences.</p>
-                </div>
-                <ul class="services-list">
-                    <li class="service reveal">
-                        <span class="service-index">01</span>
-                        <div class="service-content">
-                            <h3 class="service-name">Product Design</h3>
-                            <p class="service-description">I turn ideas, problems, and requirements into clear product experiences that people can understand and use.</p>
-                        </div>
-                    </li>
-                    <li class="service reveal">
-                        <span class="service-index">02</span>
-                        <div class="service-content">
-                            <h3 class="service-name">UI/UX Design</h3>
-                            <p class="service-description">I design intuitive interfaces and user experiences across web and mobile, with clarity at the centre.</p>
-                        </div>
-                    </li>
-                    <li class="service reveal">
-                        <span class="service-index">03</span>
-                        <div class="service-content">
-                            <h3 class="service-name">Web Development</h3>
-                            <p class="service-description">I turn designs into responsive, polished websites that are built to work—not just look good.</p>
-                        </div>
-                    </li>
-                    <li class="service reveal">
-                        <span class="service-index">04</span>
-                        <div class="service-content">
-                            <h3 class="service-name">Mobile &amp; Web App Design</h3>
-                            <p class="service-description">I design scalable experiences for digital products across mobile and web platforms.</p>
-                        </div>
-                    </li>
-                    <li class="service reveal">
-                        <span class="service-index">05</span>
-                        <div class="service-content">
-                            <h3 class="service-name">MVP Development</h3>
-                            <p class="service-description">I help turn product ideas into functional MVPs that can be tested, validated, and improved.</p>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="about" class="about-section">
-            <div class="about-grid">
-                <div class="about-heading reveal">
-                    <p class="section-label">About</p>
-                    <h2 class="about-title">I'm a Product Engineer who cares about how things work, not just how they look.</h2>
-                </div>
-                <div class="about-body reveal">
-                    <p class="about-paragraph">I'm Udochukwu Agwulonu, a Product Engineer focused on designing and building digital products that are clear, useful, and intentional. I work across product design and development, taking ideas from early concepts through to functional digital experiences.</p>
-                    <p class="about-paragraph">My approach sits between design and engineering. I think through the user experience, understand the problem behind the interface, and then build with the same attention to detail.</p>
-                    <p class="about-capabilities">Product Design &middot; UI/UX &middot; Web Development &middot; MVP Development</p>
-                    <p class="about-location">Based in Nigeria &middot; Working globally</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact-section">
-            <div class="contact-grid">
-                <div class="contact-heading reveal">
-                    <p class="section-label">Let's Build Something Together</p>
-                    <h2 class="contact-title">Have a product idea or business problem?<br>Let's build something people will actually use.</h2>
-                    <p class="contact-supporting">Whether you're building an MVP, redesigning an existing product, or creating a website for your business, I'd love to hear about it.</p>
-                    <div class="contact-availability">
-                        <p class="availability-primary">Currently available for selected projects.</p>
-                        <p class="availability-secondary">Open to freelance projects, MVPs, and product collaborations.</p>
-                    </div>
-                    <a href="https://wa.me/2348032317066" target="_blank" rel="noopener" class="contact-cta">Let's Talk &rarr;</a>
-                </div>
-                <ul class="contact-links reveal">
-                    <li class="contact-link">
-                        <a href="mailto:udochukwuagwulonu@gmail.com">Email</a>
-                        <span>udochukwuagwulonu@gmail.com</span>
-                    </li>
-                </ul>
-            </div>
-        </section>
+            <div class="hero__footer"></div>
+          </div>
+        </div>
+      </section>
     </main>
-    <footer class="site-footer">
-        <p>&copy; 2026 Udochukwu Agwulonu &mdash; Mr UD.</p>
-    </footer>
-    <script src="script.js"></script>
+  </div>
+
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="container">
+      <header class="work__header">
+        <p class="work__eyebrow">02 / Selected Work</p>
+        <h2 class="work__title" id="work-title">A few things I've built.</h2>
+      </header>
+
+      <article class="project" id="project-recsafe">
+        <div class="project__info">
+          <div class="project__heading">
+            <div class="project__index">
+              <span class="project__number">01</span>
+              <span class="project__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="project__name">RecSafe</h3>
+          </div>
+
+          <div class="project__detail">
+            <p class="project__description">A membership and contribution management platform that helps associations track payments, verify submitted receipts and maintain transparent financial records.</p>
+
+            <ul class="project__disciplines" aria-label="Disciplines">
+              <li>Product Design</li>
+              <li>Frontend Engineering</li>
+              <li>Backend Engineering</li>
+            </ul>
+
+            <a class="work__link" href="recsafe.html">View project <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
+
+        <div class="project__screens">
+          <figure class="work__screen work__screen--phone">
+            <img src="assets/projects/recsafe/recsafe-home-mobile.png" alt="RecSafe home screen showing contributions at a glance" width="1512" height="2688" loading="lazy" decoding="async">
+          </figure>
+
+          <figure class="work__screen work__screen--phone">
+            <img src="assets/projects/recsafe/recsafe-financial-records.png" alt="RecSafe financial records screen showing balance and transaction history" width="1512" height="2688" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="project-floai">
+        <div class="project__info">
+          <div class="project__heading">
+            <div class="project__index">
+              <span class="project__number">02</span>
+              <span class="project__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="project__name">FloAI</h3>
+          </div>
+
+          <div class="project__detail">
+            <p class="project__description">An AI-assisted productivity app that turns your intentions into structured weekly plans and helps you stay focused and follow through each day.</p>
+
+            <ul class="project__disciplines" aria-label="Disciplines">
+              <li>Product Design</li>
+              <li>Frontend Engineering</li>
+              <li>Backend Engineering</li>
+            </ul>
+
+            <a class="work__link" href="floai.html">View project <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
+
+        <div class="project__screens">
+          <figure class="work__screen work__screen--phone">
+            <div class="device">
+              <span class="device__side device__side--left" aria-hidden="true"></span>
+              <span class="device__side device__side--right" aria-hidden="true"></span>
+              <div class="device__glass">
+                <div class="device__screen">
+                  <img src="FloAI screens/FloAI today screen.PNG" alt="FloAI daily overview screen" loading="lazy" decoding="async">
+                  <span class="device__glare" aria-hidden="true"></span>
+                  <span class="device__island" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+          </figure>
+
+          <figure class="work__screen work__screen--phone">
+            <div class="device">
+              <span class="device__side device__side--left" aria-hidden="true"></span>
+              <span class="device__side device__side--right" aria-hidden="true"></span>
+              <div class="device__glass">
+                <div class="device__screen">
+                  <img src="FloAI screens/FloAI week planned.PNG" alt="FloAI weekly plan screen" loading="lazy" decoding="async">
+                  <span class="device__glare" aria-hidden="true"></span>
+                  <span class="device__island" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="project-benrocouture">
+        <div class="project__info">
+          <div class="project__heading">
+            <div class="project__index">
+              <span class="project__number">03</span>
+              <span class="project__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="project__name">BenroCouture</h3>
+          </div>
+
+          <div class="project__detail">
+            <p class="project__description">A digital storefront for a luxury fashion brand, showcasing its collections and lookbooks while guiding prospective clients towards enquiries and consultations.</p>
+
+            <ul class="project__disciplines" aria-label="Disciplines">
+              <li>Web Design</li>
+              <li>Frontend Development</li>
+            </ul>
+
+            <a class="work__link" href="benrocouture.html">View project <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
+
+        <div class="project__screens">
+          <figure class="work__screen work__screen--phone">
+            <div class="device">
+              <span class="device__side device__side--left" aria-hidden="true"></span>
+              <span class="device__side device__side--right" aria-hidden="true"></span>
+              <div class="device__glass">
+                <div class="device__screen">
+                  <img src="Benrocouture screens/Benrocouture styles 2.PNG" alt="BenroCouture mobile collection screen" loading="lazy" decoding="async">
+                  <span class="device__glare" aria-hidden="true"></span>
+                  <span class="device__island" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+          </figure>
+
+          <figure class="work__screen work__screen--phone">
+            <div class="device">
+              <span class="device__side device__side--left" aria-hidden="true"></span>
+              <span class="device__side device__side--right" aria-hidden="true"></span>
+              <div class="device__glass">
+                <div class="device__screen">
+                  <img src="Benrocouture screens/Benrocouture CEO.PNG" alt="BenroCouture mobile brand story screen" loading="lazy" decoding="async">
+                  <span class="device__glare" aria-hidden="true"></span>
+                  <span class="device__island" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <p class="about__eyebrow about__reveal">03 / About</p>
+
+      <div class="about__grid">
+        <div class="about__lead">
+          <h2 class="about__title about__reveal" id="about-title">
+            <span class="about__title-line">I work at the intersection</span>
+            <span class="about__title-line">of design, technology</span>
+            <span class="about__title-line">and product thinking.</span>
+          </h2>
+        </div>
+
+        <div class="about__support">
+          <div class="about__copy about__reveal">
+            <p>I'm Udochukwu Agwulonu, a Product Designer and Product Engineer. I enjoy taking ideas from their earliest stages and turning them into digital products that are thoughtful, useful and built to work.</p>
+            <p>My approach brings product thinking, user experience design and software engineering together. From understanding a problem and shaping the experience to writing the code and shipping the product, I care about how every part connects.</p>
+            <p>I believe good products should feel simple to use, make sense to the people they serve and work as well as they look.</p>
+          </div>
+
+          <div class="about__practice about__reveal">
+            <p class="about__practice-label">Areas of practice</p>
+            <ul class="about__practices">
+              <li>Product Design</li>
+              <li>UI/UX</li>
+              <li>Frontend Development</li>
+              <li>Backend Development</li>
+              <li>AI-powered Products</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <p class="services__eyebrow services__reveal">04 / Services</p>
+
+      <header class="services__header services__reveal">
+        <h2 class="services__title" id="services-title">
+          <span class="services__title-line">From the first idea</span>
+          <span class="services__title-line">to the finished product.</span>
+        </h2>
+        <p class="services__intro">I bring product thinking, design and engineering together to turn ideas into useful digital experiences.</p>
+      </header>
+
+      <ol class="services__list" role="list">
+        <li class="service services__reveal">
+          <span class="service__number" aria-hidden="true">01</span>
+          <h3 class="service__title">Product Design</h3>
+          <div class="service__detail">
+            <p class="service__description">Designing digital products around real user needs, clear interactions and thoughtful experiences.</p>
+            <ul class="service__disciplines" aria-label="Disciplines">
+              <li>Product Strategy</li>
+              <li>UX Research</li>
+              <li>UX/UI Design</li>
+              <li>Prototyping</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="service services__reveal">
+          <span class="service__number" aria-hidden="true">02</span>
+          <h3 class="service__title">Frontend Engineering</h3>
+          <div class="service__detail">
+            <p class="service__description">Translating designs into responsive, accessible and polished digital interfaces.</p>
+            <ul class="service__disciplines" aria-label="Disciplines">
+              <li>Frontend Development</li>
+              <li>Interaction Design</li>
+              <li>Responsive Interfaces</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="service services__reveal">
+          <span class="service__number" aria-hidden="true">03</span>
+          <h3 class="service__title">Product Engineering</h3>
+          <div class="service__detail">
+            <p class="service__description">Building functional products by connecting interfaces, backend systems, APIs and intelligent features.</p>
+            <ul class="service__disciplines" aria-label="Disciplines">
+              <li>Backend Development</li>
+              <li>API Integration</li>
+              <li>AI-powered Products</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <p class="contact__eyebrow contact__reveal">05 / Contact</p>
+
+      <div class="contact__grid">
+        <h2 class="contact__title contact__reveal" id="contact-title">
+          <span class="contact__title-line">Have something worth building?</span>
+          <span class="contact__title-line"><a class="button button--primary contact__cta" href="https://wa.me/2348032317066" target="_blank" rel="noopener noreferrer">Let's talk.</a></span>
+        </h2>
+
+        <div class="contact__details contact__reveal">
+          <p class="contact__support">I'm open to meaningful collaborations, product opportunities and conversations about building useful digital products.</p>
+
+          <div class="contact__actions">
+            <a class="contact__email" href="mailto:udochukwuagwulonu@gmail.com">udochukwuagwulonu@gmail.com</a>
+
+            <div class="contact__social">
+              <a href="https://www.linkedin.com/in/udochukwu-agwulonu-280175356/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/MrUD1234" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://x.com/Udochukwu_12" target="_blank" rel="noopener noreferrer">X</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__identity">
+          <p class="site-footer__wordmark">MR UD</p>
+          <p class="site-footer__role">PRODUCT DESIGNER &amp; PRODUCT ENGINEER</p>
+        </div>
+
+        <nav class="site-footer__nav" aria-label="Footer">
+          <ul class="site-footer__links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="site-footer__copyright">&copy; <span id="footer-year">2026</span> Udochukwu Agwulonu. All rights reserved.</p>
+    </div>
+
+    <div class="site-footer__signature" aria-hidden="true">
+      <span class="site-footer__signature-text">UDOCHUKWU AGWULONU</span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script src="work.js" defer></script>
+  <script src="about.js" defer></script>
+  <script src="services.js" defer></script>
+  <script src="contact.js" defer></script>
+  <script type="module" src="hero-scene.js"></script>
 </body>
 </html>
