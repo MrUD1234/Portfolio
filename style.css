@@ -825,6 +825,11 @@ body.nav-open {
   margin-bottom: clamp(1rem, 4vw, 1.5rem);
 }
 
+.hero__description a {
+  color: var(--color-accent);
+  opacity: 1;
+}
+
 .hero__actions {
   display: flex;
   flex-wrap: wrap;

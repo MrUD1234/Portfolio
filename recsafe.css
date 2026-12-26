@@ -148,6 +148,10 @@
   color: var(--color-text-primary);
 }
 
+.case-hero__cta {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
 /* Shared section rhythm */
 
 .case-section {
@@ -713,9 +717,10 @@
   }
 }
 
-/* Back to Selected Work & next project: subtle arrow movement. */
+/* Back to Selected Work, next project & live site CTA: subtle arrow movement. */
 .case-back-link span,
-.case-next__cta span {
+.case-next__cta span,
+.case-cta .case-arrow {
   display: inline-block;
   transition: transform 220ms ease;
 }
@@ -727,7 +732,9 @@
   }
 
   .case-next__link:hover .case-next__cta span,
-  .case-next__link:focus-visible .case-next__cta span {
+  .case-next__link:focus-visible .case-next__cta span,
+  .case-cta:hover .case-arrow,
+  .case-cta:focus-visible .case-arrow {
     transform: translateX(4px);
   }
 }
@@ -762,19 +769,24 @@
 }
 
 /* Button feedback (scoped). */
-.case-return.button {
+.case-return.button,
+.case-cta.button {
   transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .reveal-ready .case-return.button[data-reveal].is-visible:hover,
-  .case-return.button:not([data-reveal]):hover {
+  .case-return.button:not([data-reveal]):hover,
+  .reveal-ready .case-cta.button[data-reveal].is-visible:hover,
+  .case-cta.button:not([data-reveal]):hover {
     transform: translateY(-2px);
   }
 }
 
 .reveal-ready .case-return.button[data-reveal].is-visible:active,
-.case-return.button:active {
+.case-return.button:active,
+.reveal-ready .case-cta.button[data-reveal].is-visible:active,
+.case-cta.button:active {
   transform: translateY(0);
 }
 
@@ -795,6 +807,9 @@
   .case-next__link h2,
   .case-next__link .case-next__cta,
   .case-next__cta span,
+  .case-cta,
+  .case-cta .case-arrow,
+  .case-cta.button,
   .site-footer__links a,
   .case-return.button {
     transition: none !important;
